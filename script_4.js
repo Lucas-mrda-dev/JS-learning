@@ -19,3 +19,26 @@ const entrepreneurs = [
     { first: 'Peter', last: 'Thiel', year: 1967 }
 ];
 
+//Année 70
+let seventies = entrepreneurs.filter(person => person.year >= 1970 && person.year < 1980);
+console.log("Entrepreneurs nés dans les années 70 :", seventies);
+
+//Prénom & nom
+let fullNames = entrepreneurs.map(person => person.first + " " + person.last);
+console.log("Liste des prénoms et noms :", fullNames);
+
+//Age aujourd'hui
+let currentYear = new Date().getFullYear();
+
+entrepreneurs.forEach(person => {
+    let age = currentYear - person.year;
+    console.log(`${person.first} ${person.last} aurait ${age} ans aujourd'hui.`);
+});
+
+//Ordre alphabétique
+let sorted = entrepreneurs.sort((a, b) => {
+    if (a.last < b.last) return -1;
+    if (a.last > b.last) return 1;
+    return 0;
+});
+console.log("Triés par nom de famille :", sorted);

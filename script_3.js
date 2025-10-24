@@ -1,9 +1,9 @@
-let nombreEtages = Number(prompt("De quel nombre veux-tu calculer la factorielle ?"));
+let level = Number(prompt("De quel nombre veux-tu calculer la factorielle ?"));
 
-for (let etage = 1; etage <= nombreEtages; etage++) {
+for (let etage = 1; etage <= level; etage++) {
     let ligne = ""; 
 
-for (let i = 0; i < nombreEtages - etage; i++) {
+for (let i = 0; i < level - etage; i++) {
     ligne += " ";
 }
 
